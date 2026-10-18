@@ -1,0 +1,1 @@
+# SlideFly không cần thư viện ngoài: các script chỉ dùng thư viện chuẩn của Python 3.10+.
