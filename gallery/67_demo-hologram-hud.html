@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mẫu SlideFly · HUD hologram</title>
+<title>Mẫu Slide Morph · HUD hologram</title>
 <!-- Đổi style: thay đúng 1 dòng link styles/*.css bên dưới. Minh họa SVG vẽ theo styles/hologram-hud.art.md -->
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-base.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-layouts.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/styles/hologram-hud.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-motion.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-viz.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-icons.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-base.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-layouts.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/styles/hologram-hud.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-motion.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-viz.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-icons.css">
 <style>
 /* illustrations (hologram-hud.art.md): light line work, translucent faces, near-white edges only where it is hot */
 .art { position: absolute; overflow: visible; pointer-events: none; }
@@ -47,8 +47,8 @@
 
   <!-- 1. cover + HÌNH 1: máy bay giấy, hình chiếu bằng -->
   <section class="slide" data-layout="cover">
-    <svg class="art" style="left:1060px; top:100px" width="780" height="760" viewBox="0 0 780 760" aria-hidden="true"><path class="hd-ax" d="M390 70V640"/><ellipse class="hd-f" cx="390" cy="640" rx="150" ry="34"/><ellipse class="hd-hid" cx="390" cy="640" rx="96" ry="22"/><g class="reveal"><path class="hd-face" d="M325.5 337.2L619.9 507.2L454.5 602.8L160.1 432.8Z"/><path class="hd-f" d="M160.1 432.8L160.1 440.8L454.5 610.8L619.9 515.2L619.9 507.2M454.5 602.8V610.8"/><path class="hd-f" d="M325.5 337.2L619.9 507.2L454.5 602.8L160.1 432.8Z"/><path class="hd-f" d="M323.3 371.5L335.4 378.5M335.4 371.5L323.3 378.5M271.4 401.5L283.5 408.5M283.5 401.5L271.4 408.5M219.4 431.5L231.5 438.5M231.5 431.5L219.4 438.5M379.6 404L391.7 411M391.7 404L379.6 411M327.6 434L339.8 441M339.8 434L327.6 441M275.7 464L287.8 471M287.8 464L275.7 471M435.9 436.5L448 443.5M448 436.5L435.9 443.5M383.9 466.5L396.1 473.5M396.1 466.5L383.9 473.5M332 496.5L344.1 503.5M344.1 496.5L332 503.5M492.2 469L504.3 476M504.3 469L492.2 476M440.2 499L452.4 506M452.4 499L440.2 506M388.3 529L400.4 536M400.4 529L388.3 536M548.5 501.5L560.6 508.5M560.6 501.5L548.5 508.5M496.5 531.5L508.6 538.5M508.6 531.5L496.5 538.5M444.6 561.5L456.7 568.5M456.7 561.5L444.6 568.5"/></g><path class="hd-face" d="M325.5 197.2L619.9 367.2L454.5 462.8L160.1 292.8Z"/><path class="hd-d" d="M160.1 292.8L160.1 300.8L454.5 470.8L619.9 375.2L619.9 367.2M454.5 462.8V470.8"/><path class="hd-d" d="M325.5 197.2L619.9 367.2L454.5 462.8L160.1 292.8Z"/><path class="hd-d" d="M476.6 386L464.9 391.2L451.3 394.4L436.8 395.5L422.2 394.4L408.6 391.2L396.9 386L388 379.3L382.3 371.4L380.4 363L382.3 354.6L388 346.7L396.9 340L408.6 334.8L422.2 331.6L436.8 330.5L451.3 331.6L464.9 334.8L476.6 340L485.6 346.7L491.2 354.6L493.1 363L491.2 371.4L485.6 379.3Z"/><path class="hd-d" d="M331.1 234L391.7 269L334.6 302L274 267Z"/><path class="hd-d" d="M268.8 300L320.7 330"/><path class="hd-face" d="M325.5 57.2L619.9 227.2L454.5 322.8L160.1 152.8Z"/><path class="hd-hot" d="M160.1 152.8L160.1 160.8L454.5 330.8L619.9 235.2L619.9 227.2M454.5 322.8V330.8"/><path class="hd-hot draw" pathLength="1" style="--d:0" d="M325.5 57.2L619.9 227.2L454.5 322.8L160.1 152.8Z"/><path class="hd-bar" d="M329.4 97L542.4 220"/><path class="hd-w" d="M294.7 117L492.2 231"/><path class="hd-w" d="M267 133L440.2 233"/><path class="hd-w" d="M239.3 149L442 266"/><g class="reveal"><path class="hd-t" d="M625.9 227.2H659.9"/><circle class="hd-ar" cx="625.9" cy="227.2" r="4"/><path class="hd-plate" d="M659.9 205.2h120v44h-120z"/><text class="hd-mono" x="673.9" y="234.2">01</text><text class="hd-lb hd-sm" x="709.9" y="234.2">CHỮ</text><path class="hd-w" d="M659.9 205.2h14M659.9 205.2v12M779.9 249.2h-14M779.9 249.2v-12"/><path class="hd-t" d="M625.9 367.2H659.9"/><circle class="hd-ar" cx="625.9" cy="367.2" r="4"/><path class="hd-plate" d="M659.9 345.2h120v44h-120z"/><text class="hd-mono" x="673.9" y="374.2">02</text><text class="hd-lb hd-sm" x="709.9" y="374.2">HÌNH</text><path class="hd-w" d="M659.9 345.2h14M659.9 345.2v12M779.9 389.2h-14M779.9 389.2v-12"/><path class="hd-t" d="M625.9 507.2H659.9"/><circle class="hd-ar" cx="625.9" cy="507.2" r="4"/><path class="hd-plate" d="M659.9 485.2h120v44h-120z"/><text class="hd-mono" x="673.9" y="514.2">03</text><text class="hd-lb hd-sm" x="709.9" y="514.2">NỀN</text><path class="hd-w" d="M659.9 485.2h14M659.9 485.2v12M779.9 529.2h-14M779.9 529.2v-12"/></g><g class="reveal"><text class="hd-lb" x="0" y="22">QUÉT · SLIDEFLY</text><path class="hd-t" d="M0 34H214"/></g></svg>
-    <p class="kicker reveal">SlideFly</p>
+    <svg class="art" style="left:1060px; top:100px" width="780" height="760" viewBox="0 0 780 760" aria-hidden="true"><path class="hd-ax" d="M390 70V640"/><ellipse class="hd-f" cx="390" cy="640" rx="150" ry="34"/><ellipse class="hd-hid" cx="390" cy="640" rx="96" ry="22"/><g class="reveal"><path class="hd-face" d="M325.5 337.2L619.9 507.2L454.5 602.8L160.1 432.8Z"/><path class="hd-f" d="M160.1 432.8L160.1 440.8L454.5 610.8L619.9 515.2L619.9 507.2M454.5 602.8V610.8"/><path class="hd-f" d="M325.5 337.2L619.9 507.2L454.5 602.8L160.1 432.8Z"/><path class="hd-f" d="M323.3 371.5L335.4 378.5M335.4 371.5L323.3 378.5M271.4 401.5L283.5 408.5M283.5 401.5L271.4 408.5M219.4 431.5L231.5 438.5M231.5 431.5L219.4 438.5M379.6 404L391.7 411M391.7 404L379.6 411M327.6 434L339.8 441M339.8 434L327.6 441M275.7 464L287.8 471M287.8 464L275.7 471M435.9 436.5L448 443.5M448 436.5L435.9 443.5M383.9 466.5L396.1 473.5M396.1 466.5L383.9 473.5M332 496.5L344.1 503.5M344.1 496.5L332 503.5M492.2 469L504.3 476M504.3 469L492.2 476M440.2 499L452.4 506M452.4 499L440.2 506M388.3 529L400.4 536M400.4 529L388.3 536M548.5 501.5L560.6 508.5M560.6 501.5L548.5 508.5M496.5 531.5L508.6 538.5M508.6 531.5L496.5 538.5M444.6 561.5L456.7 568.5M456.7 561.5L444.6 568.5"/></g><path class="hd-face" d="M325.5 197.2L619.9 367.2L454.5 462.8L160.1 292.8Z"/><path class="hd-d" d="M160.1 292.8L160.1 300.8L454.5 470.8L619.9 375.2L619.9 367.2M454.5 462.8V470.8"/><path class="hd-d" d="M325.5 197.2L619.9 367.2L454.5 462.8L160.1 292.8Z"/><path class="hd-d" d="M476.6 386L464.9 391.2L451.3 394.4L436.8 395.5L422.2 394.4L408.6 391.2L396.9 386L388 379.3L382.3 371.4L380.4 363L382.3 354.6L388 346.7L396.9 340L408.6 334.8L422.2 331.6L436.8 330.5L451.3 331.6L464.9 334.8L476.6 340L485.6 346.7L491.2 354.6L493.1 363L491.2 371.4L485.6 379.3Z"/><path class="hd-d" d="M331.1 234L391.7 269L334.6 302L274 267Z"/><path class="hd-d" d="M268.8 300L320.7 330"/><path class="hd-face" d="M325.5 57.2L619.9 227.2L454.5 322.8L160.1 152.8Z"/><path class="hd-hot" d="M160.1 152.8L160.1 160.8L454.5 330.8L619.9 235.2L619.9 227.2M454.5 322.8V330.8"/><path class="hd-hot draw" pathLength="1" style="--d:0" d="M325.5 57.2L619.9 227.2L454.5 322.8L160.1 152.8Z"/><path class="hd-bar" d="M329.4 97L542.4 220"/><path class="hd-w" d="M294.7 117L492.2 231"/><path class="hd-w" d="M267 133L440.2 233"/><path class="hd-w" d="M239.3 149L442 266"/><g class="reveal"><path class="hd-t" d="M625.9 227.2H659.9"/><circle class="hd-ar" cx="625.9" cy="227.2" r="4"/><path class="hd-plate" d="M659.9 205.2h120v44h-120z"/><text class="hd-mono" x="673.9" y="234.2">01</text><text class="hd-lb hd-sm" x="709.9" y="234.2">CHỮ</text><path class="hd-w" d="M659.9 205.2h14M659.9 205.2v12M779.9 249.2h-14M779.9 249.2v-12"/><path class="hd-t" d="M625.9 367.2H659.9"/><circle class="hd-ar" cx="625.9" cy="367.2" r="4"/><path class="hd-plate" d="M659.9 345.2h120v44h-120z"/><text class="hd-mono" x="673.9" y="374.2">02</text><text class="hd-lb hd-sm" x="709.9" y="374.2">HÌNH</text><path class="hd-w" d="M659.9 345.2h14M659.9 345.2v12M779.9 389.2h-14M779.9 389.2v-12"/><path class="hd-t" d="M625.9 507.2H659.9"/><circle class="hd-ar" cx="625.9" cy="507.2" r="4"/><path class="hd-plate" d="M659.9 485.2h120v44h-120z"/><text class="hd-mono" x="673.9" y="514.2">03</text><text class="hd-lb hd-sm" x="709.9" y="514.2">NỀN</text><path class="hd-w" d="M659.9 485.2h14M659.9 485.2v12M779.9 529.2h-14M779.9 529.2v-12"/></g><g class="reveal"><text class="hd-lb" x="0" y="22">QUÉT · SLIDE MORPH</text><path class="hd-t" d="M0 34H214"/></g></svg>
+    <p class="kicker reveal">Slide Morph</p>
     <h1 class="title reveal">Slide chuyển cảnh kiểu Morph trên trình duyệt</h1>
     <p class="subtitle reveal">Một file HTML, mở bằng Chrome là trình chiếu được</p>
     <p class="meta reveal">Bộ mẫu 9 kiểu slide</p>
@@ -103,7 +103,7 @@
 
   <!-- 6. two-col + takeaway -->
   <section class="slide" data-layout="two-col">
-    <h2 class="title reveal">PowerPoint Morph và SlideFly</h2>
+    <h2 class="title reveal">PowerPoint Morph và Slide Morph</h2>
     <div class="cols">
       <div class="col reveal-left">
         <h3>PowerPoint</h3>
@@ -114,7 +114,7 @@
         </ul>
       </div>
       <div class="col reveal-right">
-        <h3>SlideFly</h3>
+        <h3>Slide Morph</h3>
         <ul>
           <li>Chạy trên trình duyệt</li>
           <li>Sửa bằng nội dung chữ</li>
@@ -164,12 +164,12 @@
 
 </div>
 </div>
-<script src="../skill/slidefly/assets/morph-viz-diagrams.js"></script>
-<script src="../skill/slidefly/assets/morph-viz.js"></script>
-<script src="../skill/slidefly/assets/morph-engine.js"></script>
-<script src="../skill/slidefly/assets/morph-nav.js"></script>
-<script src="../skill/slidefly/assets/morph-audit.js"></script>
-<script src="../skill/slidefly/assets/morph-steps.js"></script>
-<script src="../skill/slidefly/assets/morph-icons.js"></script>
+<script src="../skill/slide-morph/assets/morph-viz-diagrams.js"></script>
+<script src="../skill/slide-morph/assets/morph-viz.js"></script>
+<script src="../skill/slide-morph/assets/morph-engine.js"></script>
+<script src="../skill/slide-morph/assets/morph-nav.js"></script>
+<script src="../skill/slide-morph/assets/morph-audit.js"></script>
+<script src="../skill/slide-morph/assets/morph-steps.js"></script>
+<script src="../skill/slide-morph/assets/morph-icons.js"></script>
 </body>
 </html>

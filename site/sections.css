@@ -1,4 +1,4 @@
-/* SlideFly landing page: section styles (loaded after site.css). */
+/* Slide Morph landing page: section styles (loaded after site.css). */
 
 /* ---------- how it works: mini stage ---------- */
 .how { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; align-items: start; }

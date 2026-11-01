@@ -1,12 +1,8 @@
 # Third-party notices
 
-## SlideFly (MIT)
-
-SlideMorph is based on SlideFly by andyluu98 (https://github.com/andyluu98/slidefly), at commit 7de466d, used with the author's permission. The engine, styles, skill, templates, gallery and example decks come from SlideFly. Its MIT copyright notice is kept in `LICENSE`.
-
 ## frontend-slides (MIT)
 
-The visual styles in `skill/slidefly/assets/styles/` (except `xanh-dai-hoc`) are adaptations of the style presets and bold template pack in https://github.com/zarazhangrui/frontend-slides. The fixed 1920x1080 stage and the reveal classes in `morph-base.css` follow the same project's approach.
+The visual styles in `skill/slide-morph/assets/styles/` (except `xanh-dai-hoc`) are adaptations of the style presets and bold template pack in https://github.com/zarazhangrui/frontend-slides. The fixed 1920x1080 stage and the reveal classes in `morph-base.css` follow the same project's approach.
 
 ```
 MIT License
@@ -34,7 +30,7 @@ SOFTWARE.
 
 ## Tabler Icons (MIT)
 
-Icons referenced with `<i class="ico" data-icon="...">` come from Tabler Icons (https://tabler.io/icons), version pinned in `skill/slidefly/scripts/icons.py`. `skill/slidefly/assets/icons/tabler-index.json` is derived from its `icons.json` (names, categories, tags). Brand marks remain the property of their owners.
+Icons referenced with `<i class="ico" data-icon="...">` come from Tabler Icons (https://tabler.io/icons), version pinned in `skill/slide-morph/scripts/icons.py`. `skill/slide-morph/assets/icons/tabler-index.json` is derived from its `icons.json` (names, categories, tags). Brand marks remain the property of their owners.
 
 ```
 MIT License
@@ -54,4 +50,4 @@ Fonts are not bundled. Styles load them at runtime from fonts.googleapis.com; ea
 
 ## lemo-opuscar (MIT)
 
-Luật mỹ thuật của 34 style hai lớp (các mục có `"art": true` trong `skill/slidefly/assets/styles/index.json`, ví dụ `blueprint`, `thuy-mac`, `whiteboard`, `ukiyoe`, `roi-bong`) phỏng theo `styles/<slug>/STYLE.md` của [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) (commit a75e2b3), Copyright (c) 2026 LemoLab, giấy phép MIT. File CSS và minh họa SVG trong repo này được viết mới; không chép mã nguồn hay hình ảnh của lemo-opuscar.
+Luật mỹ thuật của 34 style hai lớp (các mục có `"art": true` trong `skill/slide-morph/assets/styles/index.json`, ví dụ `blueprint`, `thuy-mac`, `whiteboard`, `ukiyoe`, `roi-bong`) phỏng theo `styles/<slug>/STYLE.md` của [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) (commit a75e2b3), Copyright (c) 2026 LemoLab, giấy phép MIT. File CSS và minh họa SVG trong repo này được viết mới; không chép mã nguồn hay hình ảnh của lemo-opuscar.

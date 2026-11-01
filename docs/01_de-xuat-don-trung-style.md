@@ -1,8 +1,8 @@
-# Đề xuất dọn các style trùng của SlideFly
+# Đề xuất dọn các style trùng của Slide Morph
 
 **Trạng thái: ĐÃ DUYỆT VÀ THỰC HIỆN (10/10/2026).** Người dùng duyệt cả 6 nhóm, nhóm 4 giữ `swiss-modern`; giữ `monochrome`, `blue-professional`, `raw-grid`. 6 style nghỉ (`cartesian`, `mat`, `bold-signal`, `electric-studio`, `pin-and-paper`, `vellum`) đã chuyển vào các thư mục `_backup/` trên máy, không xóa.
 
-Phạm vi: 57 style cũ (số 01 tới 57 trong `skill/slidefly/assets/styles/index.json`). 6 style hai lớp mới (58 tới 63: blueprint, thuy-mac, mau-nuoc, iso-infographic, risograph, cat-giay-do) không đưa vào diện gộp.
+Phạm vi: 57 style cũ (số 01 tới 57 trong `skill/slide-morph/assets/styles/index.json`). 6 style hai lớp mới (58 tới 63: blueprint, thuy-mac, mau-nuoc, iso-infographic, risograph, cat-giay-do) không đưa vào diện gộp.
 
 ## 1. Tóm tắt
 
@@ -139,7 +139,7 @@ Không có style nào có chữ không đọc được (nhìn ở 1280x720). B�
 
 | Loại | Đường dẫn |
 |---|---|
-| CSS | `skill/slidefly/assets/styles/<slug>.css` (6 file) |
+| CSS | `skill/slide-morph/assets/styles/<slug>.css` (6 file) |
 | Deck demo | `gallery/15_demo-cartesian.html`, `gallery/25_demo-mat.html`, `gallery/44_demo-bold-signal.html`, `gallery/01_demo-electric-studio.html`, `gallery/29_demo-pin-and-paper.html`, `gallery/41_demo-vellum.html` |
 | Ảnh chụp | `gallery/anh/<slug>-1.jpg` và `gallery/anh/<slug>-4.jpg` (12 file) |
 
@@ -149,7 +149,7 @@ Số thứ tự các file demo còn lại sẽ có chỗ trống (ví dụ khôn
 
 | File | Chỗ sửa |
 |---|---|
-| `skill/slidefly/assets/styles/index.json` | xóa 6 mục: `electric-studio` (dòng 3), `cartesian` (dòng 185), `mat` (dòng 315), `pin-and-paper` (dòng 367), `vellum` (dòng 523), `bold-signal` (dòng 560) |
+| `skill/slide-morph/assets/styles/index.json` | xóa 6 mục: `electric-studio` (dòng 3), `cartesian` (dòng 185), `mat` (dòng 315), `pin-and-paper` (dòng 367), `vellum` (dòng 523), `bold-signal` (dòng 560) |
 | `gallery/00-gallery.html` | **không sửa tay**, chạy lại `python site/build-gallery.py` (sinh lại thẻ, số 63 thành 57 ở dòng 21) |
 | `index.html` | cũng do `site/build-gallery.py` sinh lại phần kệ style và số đếm (theo ghi chú đầu file script). Sau khi chạy phải rà lại các chỗ có "63 style": dòng 7, 9, 54, 150, 176, 341; nếu script không đổi hết thì sửa tay |
 | `docs/gallery.jpg` | ảnh ghép dùng ở README và thẻ og:image, cần chụp lại sau khi dọn |
@@ -161,21 +161,21 @@ Lưu ý: hiện cây làm việc đang có thay đổi chưa commit ở `gallery
 | File | Dòng | Việc |
 |---|---|---|
 | `README.md` | 3, 5, 7, 17, 80, 85 | đổi "63 style" thành "57 style" (dòng 85 là "63 deck demo" thành 57). Dòng 17 chia nguồn "12 preset và 34 bold template, 1 mẫu Morph, 10 style mới, 6 style hai lớp": phải đếm lại phần "12 preset" và "34 bold template" sau khi trừ 6 style, em chưa tự đoán style nào thuộc nhóm nào |
-| `skill/slidefly/SKILL.md` | 3 | trong `description` đổi "63 style" thành "57 style" |
-| `skill/slidefly/references/style-presets.md` | 1 | tiêu đề "63 style" thành "57 style" |
+| `skill/slide-morph/SKILL.md` | 3 | trong `description` đổi "63 style" thành "57 style" |
+| `skill/slide-morph/references/style-presets.md` | 1 | tiêu đề "63 style" thành "57 style" |
 | | 11 | bỏ `electric-studio`, `cartesian` khỏi hàng "Doanh nghiệp, báo cáo, tư vấn" |
 | | 13 | bỏ `bold-signal` khỏi hàng "Pitch, ra mắt sản phẩm" |
 | | 15 | bỏ `vellum` khỏi hàng "Sang trọng, thời trang" |
 | | 16 | bỏ `mat` khỏi hàng "Văn hóa, kể chuyện" |
 | | 17 | bỏ `pin-and-paper` khỏi hàng "Thủ công, cộng đồng" |
 | | 31 | bỏ ghi chú so sánh `bold-signal` với `signal` |
-| `skill/slidefly/references/layouts.md` | 211, 239 | câu "đã kiểm trên cả 57 style" là kết quả kiểm cũ, cần quyết định giữ nguyên hay kiểm lại; không phải lỗi, chỉ là con số lịch sử |
+| `skill/slide-morph/references/layouts.md` | 211, 239 | câu "đã kiểm trên cả 57 style" là kết quả kiểm cũ, cần quyết định giữ nguyên hay kiểm lại; không phải lỗi, chỉ là con số lịch sử |
 
 ### 6.4. Đã kiểm tra, KHÔNG bị ảnh hưởng
 
 - `examples/ai-agent-stencil-tablet-20-slide.html` và `examples/ai-agent-swiss-15-slide.html` dùng `stencil-tablet` và `swiss-modern`, đều được giữ.
-- `skill/slidefly/templates/deck-giao-dien.html` (dùng `pastel-geometry`), `deck-bo-cuc.html` và `deck-khung.html` (dùng `soft-editorial`): cả hai style này đều không nằm trong danh sách nghỉ.
-- `skill/slidefly/scripts/pick-styles.py` đọc `index.json` nên tự cập nhật; không có tên 6 style này viết cứng trong script.
+- `skill/slide-morph/templates/deck-giao-dien.html` (dùng `pastel-geometry`), `deck-bo-cuc.html` và `deck-khung.html` (dùng `soft-editorial`): cả hai style này đều không nằm trong danh sách nghỉ.
+- `skill/slide-morph/scripts/pick-styles.py` đọc `index.json` nên tự cập nhật; không có tên 6 style này viết cứng trong script.
 - `THIRD_PARTY.md` và các file `.art.md`: không nhắc tới 6 style nghỉ.
 - Không file CSS nào `@import` một trong 6 style nghỉ (chỉ có chữ "mat frame" trong ghi chú của `vellum.css`, không liên quan).
 
@@ -190,8 +190,8 @@ Lưu ý: hiện cây làm việc đang có thay đổi chưa commit ở `gallery
 
 | Số liệu | Nguồn |
 |---|---|
-| Danh sách 57 + 6 style, mô tả, font | `skill/slidefly/assets/styles/index.json` (63 mục, 6 mục cuối có `art: true`) |
-| Token màu, font, diễn viên | khối `.deck-stage` trong `skill/slidefly/assets/styles/<slug>.css`, lưu ở `p0/features.json` |
+| Danh sách 57 + 6 style, mô tả, font | `skill/slide-morph/assets/styles/index.json` (63 mục, 6 mục cuối có `art: true`) |
+| Token màu, font, diễn viên | khối `.deck-stage` trong `skill/slide-morph/assets/styles/<slug>.css`, lưu ở `p0/features.json` |
 | Nền ΔE, màu chủ đạo | em tự tính từ `gallery/anh/<slug>-1.jpg` và `-4.jpg` (lượng tử hóa 5 màu, khoảng cách Lab CIE76), lưu ở `p0/imgsim.json` |
 | Hạng khoảng cách ảnh (cặp `cartesian` và `wabi` đứng thứ 1 trong 1596 cặp) | em tự tính, `p0/imgsim.json` |
 | Dòng tham chiếu cần sửa | tìm bằng grep trên toàn repo ngày 10/10/2026 (số dòng đúng với trạng thái làm việc lúc đó) |

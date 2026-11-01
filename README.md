@@ -1,4 +1,4 @@
-# SlideMorph
+# Slide Morph
 
 Skill cho [Claude Code](https://claude.com/claude-code), [Codex](https://learn.chatgpt.com/docs/build-skills) (ChatGPT) và [Antigravity](https://antigravity.google/docs/skills) (Gemini) tạo **slide HTML có hiệu ứng chuyển cảnh kiểu PowerPoint Morph**: hình trang trí trượt, phóng to, đổi màu liền mạch giữa các slide. Một file HTML, mở bằng Chrome là trình chiếu được. Có **85 style**, bố cục tự lấp đầy theo lượng chữ và tự đo độ trống của từng slide.
 
@@ -38,7 +38,7 @@ Mỗi style có một nhóm hình cố định gọi là **diễn viên**. Mỗi
 
 ## Cài đặt
 
-Skill viết theo chuẩn chung `SKILL.md`, nên cùng một thư mục `skill/slidefly` chạy được trên ba app. Tải repo về một lần, rồi chép vào thư mục skill của app anh/chị dùng (cài nhiều app thì chép vào nhiều chỗ):
+Skill viết theo chuẩn chung `SKILL.md`, nên cùng một thư mục `skill/slide-morph` chạy được trên ba app. Tải repo về một lần, rồi chép vào thư mục skill của app anh/chị dùng (cài nhiều app thì chép vào nhiều chỗ):
 
 | App | Thư mục skill dùng cho mọi dự án |
 |---|---|
@@ -51,9 +51,9 @@ macOS, Linux, Git Bash:
 ```bash
 git clone https://github.com/vuhai2002/slide-morph.git
 mkdir -p ~/.claude/skills ~/.agents/skills ~/.gemini/config/skills
-cp -r slide-morph/skill/slidefly ~/.claude/skills/
-cp -r slide-morph/skill/slidefly ~/.agents/skills/
-cp -r slide-morph/skill/slidefly ~/.gemini/config/skills/
+cp -r slide-morph/skill/slide-morph ~/.claude/skills/
+cp -r slide-morph/skill/slide-morph ~/.agents/skills/
+cp -r slide-morph/skill/slide-morph ~/.gemini/config/skills/
 ```
 
 Windows PowerShell:
@@ -62,21 +62,21 @@ Windows PowerShell:
 git clone https://github.com/vuhai2002/slide-morph.git
 foreach ($d in "$HOME\.claude\skills", "$HOME\.agents\skills", "$HOME\.gemini\config\skills") {
   New-Item -ItemType Directory -Force $d | Out-Null
-  Copy-Item -Recurse slide-morph\skill\slidefly $d
+  Copy-Item -Recurse slide-morph\skill\slide-morph $d
 }
 ```
 
-Mở lại app (hoặc phiên mới) để app nhận skill. Gọi skill: Claude gõ `/slidefly`, Codex gõ `$slidefly`, Antigravity nói thẳng yêu cầu làm slide là agent tự chọn skill. Chỉ muốn dùng cho một dự án thì chép vào `.claude/skills/` (Claude) hoặc `.agents/skills/` (Codex, Antigravity) trong thư mục dự án.
+Mở lại app (hoặc phiên mới) để app nhận skill. Gọi skill: Claude gõ `/slide-morph`, Codex gõ `$slide-morph`, Antigravity nói thẳng yêu cầu làm slide là agent tự chọn skill. Chỉ muốn dùng cho một dự án thì chép vào `.claude/skills/` (Claude) hoặc `.agents/skills/` (Codex, Antigravity) trong thư mục dự án.
 
 Python chỉ cần cho các script kiểm tra và đóng gói. Deck tạo ra chạy được trên mọi trình duyệt hiện đại mà không cần Python.
 
 ## Cách dùng
 
-Trong Claude Code gõ `/slidefly`, trong Codex gõ `$slidefly`, hoặc nói tự nhiên (Antigravity và cả ba app đều tự nhận ra), ví dụ: *"Làm 20 slide giải thích AI Agent, style stencil-tablet"*. Skill sẽ lập dàn ý, chọn kiểu slide, dựng deck, tự kiểm tra rồi đóng gói thành một file HTML.
+Trong Claude Code gõ `/slide-morph`, trong Codex gõ `$slide-morph`, hoặc nói tự nhiên (Antigravity và cả ba app đều tự nhận ra), ví dụ: *"Làm 20 slide giải thích AI Agent, style stencil-tablet"*. Skill sẽ lập dàn ý, chọn kiểu slide, dựng deck, tự kiểm tra rồi đóng gói thành một file HTML.
 
 Dùng thủ công không qua Claude:
 
-1. Chép `skill/slidefly/templates/deck-mau.html`, đổi dòng `<link>` sang style muốn dùng (danh sách ở `assets/styles/index.json`).
+1. Chép `skill/slide-morph/templates/deck-mau.html`, đổi dòng `<link>` sang style muốn dùng (danh sách ở `assets/styles/index.json`).
 2. Thay nội dung các `<section class="slide" data-layout="...">` (markup mẫu ở `references/layouts.md`).
 3. Đóng gói: `python scripts/inline-assets.py nguon.html deck.html`
 4. Kiểm tra: mở deck trong trình duyệt, gõ `deck.audit()` trong console.
@@ -86,7 +86,7 @@ Dùng thủ công không qua Claude:
 ## Cấu trúc
 
 ```
-skill/slidefly/
+skill/slide-morph/
 ├── SKILL.md                 quy trình cho agent (Claude, Codex, Antigravity đọc chung)
 ├── agents/openai.yaml       tên và mô tả hiện trong app Codex
 ├── assets/
@@ -114,10 +114,8 @@ gallery/                     00-gallery.html + 85 deck demo
 
 ## Ghi nguồn
 
-SlideMorph phát triển dựa trên [SlideFly](https://github.com/andyluu98/slidefly) của andyluu98 (MIT), đã được tác giả đồng ý. Engine, style, skill, gallery và deck mẫu gốc đến từ SlideFly.
-
-Các style phỏng theo [frontend-slides](https://github.com/zarazhangrui/frontend-slides) của Zara Zhang (MIT); 34 style hai lớp phỏng theo [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) của LemoLab (MIT), qua [MotionFly](https://github.com/andyluu98/MotionFly). Icon từ [Tabler Icons](https://tabler.io/icons) (MIT) và [Lucide](https://lucide.dev) (ISC). Font tải từ Google Fonts (SIL Open Font License). Chi tiết ở [THIRD_PARTY.md](THIRD_PARTY.md).
+Các style phỏng theo [frontend-slides](https://github.com/zarazhangrui/frontend-slides) của Zara Zhang (MIT); 34 style hai lớp phỏng theo [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) của LemoLab (MIT). Icon từ [Tabler Icons](https://tabler.io/icons) (MIT) và [Lucide](https://lucide.dev) (ISC). Font tải từ Google Fonts (SIL Open Font License). Chi tiết ở [THIRD_PARTY.md](THIRD_PARTY.md).
 
 ## Giấy phép
 
-[MIT](LICENSE). Giữ nguyên bản quyền của andyluu98 cho phần gốc từ SlideFly, thêm bản quyền của vuhai2002 cho phần chỉnh sửa trong SlideMorph.
+[MIT](LICENSE)

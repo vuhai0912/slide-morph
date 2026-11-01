@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mẫu SlideFly · Múa rối bóng</title>
+<title>Mẫu Slide Morph · Múa rối bóng</title>
 <!-- Đổi style: thay đúng 1 dòng link styles/*.css bên dưới. Minh họa SVG vẽ theo styles/roi-bong.art.md -->
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-base.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-layouts.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/styles/roi-bong.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-motion.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-viz.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-icons.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-base.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-layouts.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/styles/roi-bong.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-motion.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-viz.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-icons.css">
 <style>
 /* hand-drawn figures (roi-bong.art.md): carved hide on a lit cloth, holes are real holes, dyes are translucent */
 .art { position: absolute; overflow: visible; pointer-events: none; }
@@ -37,7 +37,7 @@
   <!-- 1. cover -->
   <section class="slide" data-layout="cover">
     <svg class="art" style="left:0px; top:0px" width="1920" height="1080" viewBox="0 0 1920 1080" aria-hidden="true"><g class="reveal"><g transform="translate(1066 396) rotate(-6)"><path class="rb-cord" d="M0 0L56.2 -56.4L200 0"/><path class="rb-ink" fill-rule="evenodd" d="M137.3 33.1L136.9 33.6L136.8 34.3L137.2 34.9L138 35.2L150 33.2L159.9 35.2L160.8 34.9L161.2 34L160.6 33L150 26.8ZM200 113L200 0L0 0L0 113ZM11 11L189 11L189 66L150 80L112 58L74 84L44 70L11 86ZM189 101.4L188 102L179.5 101.8L177.6 100.4L176.2 98.5L175.3 96.3L175 94L175.4 91.5L175.6 93.1L176.4 95.2L177.8 97L179.6 98.4L181.7 99.2L184 99.5L186.3 99.2L189 97.9ZM158 102L155.6 100.4L154.2 98.5L153.3 96.3L153 94L153.4 91.5L153.6 93.1L154.4 95.2L155.8 97L157.6 98.4L159.7 99.2L162 99.5L164.3 99.2L166.4 98.4L168.2 97L169.6 95.2L170.4 93.1L170.6 91.5L171 94L170.7 96.3L169.8 98.5L168.4 100.4L166 102ZM136 102L133.6 100.4L132.2 98.5L131.3 96.3L131 94L131.4 91.5L131.6 93.1L132.4 95.2L133.8 97L135.6 98.4L137.7 99.2L140 99.5L142.3 99.2L144.4 98.4L146.2 97L147.6 95.2L148.4 93.1L148.6 91.5L149 94L148.7 96.3L147.8 98.5L146.4 100.4L144 102ZM114 102L111.6 100.4L110.2 98.5L109.3 96.3L109 94L109.4 91.5L109.6 93.1L110.4 95.2L111.8 97L113.6 98.4L115.7 99.2L118 99.5L120.3 99.2L122.4 98.4L124.2 97L125.6 95.2L126.4 93.1L126.6 91.5L127 94L126.7 96.3L125.8 98.5L124.4 100.4L122 102ZM92 102L89.6 100.4L88.2 98.5L87.3 96.3L87 94L87.4 91.5L87.6 93.1L88.4 95.2L89.8 97L91.6 98.4L93.7 99.2L96 99.5L98.3 99.2L100.4 98.4L102.2 97L103.6 95.2L104.4 93.1L104.6 91.5L105 94L104.7 96.3L103.8 98.5L102.4 100.4L100 102ZM70 102L67.6 100.4L66.2 98.5L65.3 96.3L65 94L65.4 91.5L65.6 93.1L66.4 95.2L67.8 97L69.6 98.4L71.7 99.2L74 99.5L76.3 99.2L78.4 98.4L80.2 97L81.6 95.2L82.4 93.1L82.6 91.5L83 94L82.7 96.3L81.8 98.5L80.4 100.4L78 102ZM48 102L45.6 100.4L44.2 98.5L43.3 96.3L43 94L43.4 91.5L43.6 93.1L44.4 95.2L45.8 97L47.6 98.4L49.7 99.2L52 99.5L54.3 99.2L56.4 98.4L58.2 97L59.6 95.2L60.4 93.1L60.6 91.5L61 94L60.7 96.3L59.8 98.5L58.4 100.4L56 102ZM26 102L23.6 100.4L22.2 98.5L21.3 96.3L21 94L21.4 91.5L21.6 93.1L22.4 95.2L23.8 97L25.6 98.4L27.7 99.2L30 99.5L32.3 99.2L34.4 98.4L36.2 97L37.6 95.2L38.4 93.1L38.6 91.5L39 94L38.7 96.3L37.8 98.5L36.4 100.4L34 102Z"/><circle class="rb-och" cx="58" cy="46" r="17"/><circle class="rb-ring" style="stroke-width:2" cx="58" cy="46" r="17"/><path class="rb-red" fill-rule="evenodd" d="M106.1 109.5L104.9 108.1L103.5 106.9L101.8 106.2L100 106L98.2 106.2L96.5 106.9L95.1 108.1L93.9 109.5L92.4 112.6L82 166.6L82.3 168.1L83.6 169L85.1 168.7L86 167.4L93.4 128.7L90 158.8L90.4 160.2L91.8 161L93.2 160.6L94 159.2L98 123.7L98.2 151.8L99.2 152.8L100.8 152.8L101.4 152.4L102 151L102 123.7L106.2 160L106.8 160.6L108.2 161L109.6 160.2L110 158.8L106.6 128.7L114 167.4L114.9 168.7L115.6 169L117.1 168.7L118 167.4L107.6 112.6Z"/></g></g></svg>
-    <p class="kicker reveal">SlideFly</p>
+    <p class="kicker reveal">Slide Morph</p>
     <h1 class="title reveal">Slide chuyển cảnh kiểu Morph trên trình duyệt</h1>
     <p class="subtitle reveal">Một file HTML, mở bằng Chrome là trình chiếu được</p>
     <p class="meta reveal">Bộ mẫu 9 kiểu slide</p>
@@ -109,7 +109,7 @@
 
   <!-- 6. two-col -->
   <section class="slide" data-layout="two-col">
-    <h2 class="title reveal">PowerPoint Morph và SlideFly</h2>
+    <h2 class="title reveal">PowerPoint Morph và Slide Morph</h2>
     <div class="cols">
       <div class="col reveal-left">
         <h3>PowerPoint</h3>
@@ -120,7 +120,7 @@
         </ul>
       </div>
       <div class="col reveal-right">
-        <h3>SlideFly</h3>
+        <h3>Slide Morph</h3>
         <ul>
           <li>Chạy trên trình duyệt</li>
           <li>Sửa bằng nội dung chữ</li>
@@ -201,12 +201,12 @@
 
 </div>
 </div>
-<script src="../skill/slidefly/assets/morph-viz-diagrams.js"></script>
-<script src="../skill/slidefly/assets/morph-viz.js"></script>
-<script src="../skill/slidefly/assets/morph-engine.js"></script>
-<script src="../skill/slidefly/assets/morph-nav.js"></script>
-<script src="../skill/slidefly/assets/morph-audit.js"></script>
-<script src="../skill/slidefly/assets/morph-steps.js"></script>
-<script src="../skill/slidefly/assets/morph-icons.js"></script>
+<script src="../skill/slide-morph/assets/morph-viz-diagrams.js"></script>
+<script src="../skill/slide-morph/assets/morph-viz.js"></script>
+<script src="../skill/slide-morph/assets/morph-engine.js"></script>
+<script src="../skill/slide-morph/assets/morph-nav.js"></script>
+<script src="../skill/slide-morph/assets/morph-audit.js"></script>
+<script src="../skill/slide-morph/assets/morph-steps.js"></script>
+<script src="../skill/slide-morph/assets/morph-icons.js"></script>
 </body>
 </html>

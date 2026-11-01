@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mẫu SlideFly · Ký họa đô thị</title>
+<title>Mẫu Slide Morph · Ký họa đô thị</title>
 <!-- Đổi style: thay đúng 1 dòng link styles/*.css bên dưới. Minh họa SVG vẽ theo styles/urban-sketch.art.md -->
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-base.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-layouts.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/styles/urban-sketch.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-motion.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-viz.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-icons.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-base.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-layouts.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/styles/urban-sketch.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-motion.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-viz.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-icons.css">
 <style>
 /* pen-and-wash figures (urban-sketch.art.md): sepia fineliner + loose colour kept a few px off the line */
 .art { position: absolute; overflow: visible; pointer-events: none; }
@@ -42,7 +42,7 @@
   <!-- 1. cover + HÌNH 1 -->
   <section class="slide" data-layout="cover">
     <svg class="art" style="left:1120px; top:200px" width="700" height="540" viewBox="0 0 700 540" aria-hidden="true"><defs><filter id='usA1' x='-6%' y='-6%' width='112%' height='112%'><feTurbulence type='fractalNoise' baseFrequency='.035' numOctaves='3' seed='13' result='a'/><feDisplacementMap in='SourceGraphic' in2='a' scale='6' xChannelSelector='R' yChannelSelector='G' result='d'/><feTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='2' seed='18' result='g'/><feColorMatrix in='g' type='matrix' values='0 0 0 0 .32 0 0 0 0 .24 0 0 0 0 .16 0 0 0 -1.5 .8' result='gm'/><feComposite in='gm' in2='d' operator='in' result='gc'/><feMerge><feMergeNode in='d'/><feMergeNode in='gc'/></feMerge></filter></defs><path class="us-shade" d="M72.6 37.6C108.4 10.2 624.3 10.2 659.7 37.4C695.2 64.6 699.5 463.9 663.7 491.3C628 518.7 99.2 521 63.7 493.8C28.3 466.5 36.9 64.9 72.6 37.6Z"/><path class="us-sheet" d="M56.7 25.2C92.3 -2.5 604.8 -7.8 640.3 18.8C675.7 45.4 683 440.5 647.4 468.2C611.9 495.8 83 506.2 47.5 479.6C12.1 453 21.2 52.8 56.7 25.2Z"/><path class="us-k draw" pathLength="1" style="--d:0" d="M55.8 23.7Q104.9 25.1 129.4 23.5Q154 21.9 178.5 22.2Q203.1 22.6 227.6 21.4Q252.1 20.3 276.7 20.7Q301.2 21.2 325.8 21.6Q350.3 22 374.9 21.5Q399.4 21 423.9 19.4Q448.5 17.8 473 16.9Q497.5 16.1 522.1 17.2Q546.7 18.3 571.2 17Q595.7 15.7 620.3 15.6L644.8 15.5M641.6 13.6Q641.2 59.6 642.4 82.7Q643.5 105.7 644.6 128.7Q645.6 151.7 645.6 174.7Q645.5 197.7 644.7 220.8Q643.8 243.8 645.2 266.8Q646.5 289.8 646.2 312.9Q645.8 335.9 647.1 358.9Q648.3 381.9 648.7 404.9Q649 428 649.5 451L649.9 474M651.1 469.5Q604.8 468.9 581.7 470.1Q558.6 471.4 535.4 472.3Q512.3 473.2 489.2 473.3Q466 473.4 442.9 473.9Q419.8 474.4 396.6 475.5Q373.5 476.5 350.4 475.4Q327.2 474.3 304.1 475.1Q281 476 257.8 474.5Q234.6 472.9 211.5 474.9Q188.4 476.9 165.3 477.8Q142.2 478.8 119 477.8Q95.9 476.8 72.7 477.4L49.6 478M51.1 478.2Q49.9 427.5 51 402.1Q52.2 376.8 52.1 351.4Q52.1 326.1 52.5 300.7Q52.9 275.4 52.5 250Q52.1 224.7 54.2 199.4Q56.3 174 55.1 148.7Q53.9 123.3 55.8 98Q57.7 72.6 58 47.3L58.3 21.9"/><g class="reveal"><text class="us-hand us-sm" x="92" y="64">Hình 1 · ký họa tại chỗ</text><path class="us-t" d="M90.4 76.3Q138.6 75.1 162.7 75.6Q186.8 76 210.9 75.5Q235.1 75 259.2 76.1Q283.3 77.2 307.4 76L331.5 74.8"/></g><path class="us-k draw" pathLength="1" style="--d:.1" d="M91.1 391.7Q138.7 392.1 162.5 391.1Q186.3 390.2 210.1 391.2Q233.9 392.2 257.7 393.4Q281.4 394.7 305.2 393Q329 391.4 352.8 392.3Q376.6 393.2 400.4 391.7Q424.2 390.1 448 391.4Q471.7 392.8 495.5 393.3Q519.3 393.8 543.1 393.1Q566.9 392.4 590.7 391.8L614.5 391.1"/><path class="us-g" d="M127.2 393.7Q127.4 344.3 127.6 319.7Q127.7 295 127.9 270.3L128.1 245.7M127.5 247.7L193.7 196.9M188.3 199L252.2 247.4M251.4 241.5Q250.9 292.2 251.4 317.5Q251.8 342.9 251.9 368.2L252.1 393.6M117.5 391.5Q166.1 392.3 190.4 392.3Q214.8 392.2 239.1 392L263.4 391.7M226.9 222L227.1 187.9M217.2 189.8L241 190.1M146.8 263.7L177.4 263.6M176.2 263.4L176.2 296M177.3 295.8L148 296M148.9 297.4L148.8 262.6M162.8 263.5L162.5 295.6M201.8 263.3L231.5 263.6M230.2 262.8L230.7 295.7M232.8 295.7L202.5 295.8M203.7 297.4L203.4 261.1M217.1 263.5L217.2 295.6M147.9 307.2L177 307.2M176 305.5L176.2 341.6M177 339.7L147.5 340.1M149.1 341.4L148.9 306.5M162.7 307.3L162.6 339.4M203.1 307.5L232.9 307.4M231 306.8L231.2 339.8M232.6 339.5L201.4 339.4M203.5 339.9L203.1 306M217.6 307.3L217.5 339.4M175.3 392.7L175 358.2M174.5 360.8L190.2 344M189 343.5L205.9 361.1M204.8 358.1L204.8 392.8"/><g filter="url(#usA1)" transform="translate(5 4)" class="reveal"><path class="us-pink" d="M406.5 390C397.5 379.4 395 225.4 403.8 214.8C412.6 204.2 543.7 202.6 552.6 213.1C561.6 223.7 562.1 380.1 553.3 390.7C544.6 401.3 415.4 400.5 406.5 390Z"/><path class="us-vio" d="M517.2 213C519.6 202.3 553.4 204.4 555.7 215.2C557.9 226 556.7 382.4 554.2 393.1C551.8 403.7 517.7 403.6 515.5 392.8C513.2 382 514.7 223.6 517.2 213Z"/><path class="us-red" d="M399.3 216.5C403.4 212.7 471.6 157.6 481.2 157.6C490.9 157.7 556.5 213.5 560.4 217.2C564.3 220.9 551.1 221.5 546.3 219.3C541.6 217.1 489.5 180.4 481.4 180.5C473.3 180.6 416.8 219.2 411.9 221.3C407 223.5 395.1 220.3 399.3 216.5Z"/><path class="us-teal" d="M430.9 234.4C432.9 232 460.7 232.8 462.7 235.2C464.7 237.7 466.2 272.9 464.3 275.3C462.3 277.6 432 276.9 430 274.4C428 272 429 236.7 430.9 234.4Z"/><path class="us-teal" d="M497.4 234.8C499.2 232.5 526.8 232.8 528.7 235.2C530.7 237.6 531.7 273 529.9 275.3C528 277.6 499.2 276 497.3 273.5C495.3 271.1 495.5 237.1 497.4 234.8Z"/><path class="us-teal" d="M429.9 288C431.8 285.6 461.6 286.2 463.7 288.6C465.8 291 466.3 325.8 464.3 328.2C462.4 330.5 432.8 330.7 430.7 328.3C428.7 325.9 427.9 290.4 429.9 288Z"/><path class="us-teal" d="M495.9 289.5C498 287.3 528.2 287.1 530.2 289.4C532.3 291.7 532.1 325 530.1 327.3C528 329.6 497.7 329.9 495.6 327.6C493.6 325.4 493.8 291.8 495.9 289.5Z"/><path class="us-brown" d="M462.4 391.4C460.4 388.2 460.6 342.5 462.7 339.3C464.9 336.1 496.3 335.4 498.4 338.6C500.5 341.8 499.5 389.4 497.3 392.6C495.1 395.8 464.5 394.6 462.4 391.4Z"/></g><path class="us-k draw" pathLength="1" style="--d:.35" d="M405.4 393.4Q404.9 332.7 405 302.4Q405.2 272 405.5 241.7L405.8 211.3M403.8 215.6Q444.1 186.9 463.4 171.4L482.7 155.9M476.5 153.8Q515.6 185.5 536 200.3L556.3 215.1M554.9 209.5Q554.3 255.7 554.3 278.8Q554.3 301.9 554 325Q553.8 348.1 553.9 371.2L554 394.3M394 391.6Q451.3 392.6 480 393.1Q508.7 393.6 537.3 392.8L566 392.1M525.3 184.1L525.2 146.3M514 149.2L537.9 148.9M428.5 235.2L465.8 234.9M463.9 233.2L463.5 274.7M465.2 274.6L429.6 274.5M430.4 276.9L430.5 235.3M447 235.4L446.8 274.5M496 234.9L531.2 235.5M529.9 234.7L529.5 276.9M530.2 274.9L495.5 274.5M496.2 275.7L496.1 233.1M512.8 235.4L513 274.5M428.8 288.7L464.2 288.5M463.7 288.4L463.5 330.3M464.6 327.8L430.3 327.6M430.7 328.2L430.7 287.4M447.1 288.8L447 327.9M494.5 288.8L531.7 289M529.8 287.5L529.5 330.3M531.8 328.3L496.4 327.9M496.2 328L496.4 288.1M513.2 288.8L513.3 327.9M461.8 394L462 351.9M461.7 353.1L480.8 333.8M479.9 334.3L498.7 353.7M497.9 352.7L498 392.8"/><g class="reveal"><path class="us-t" d="M262 262C292 226 322 300 352 262C366 246 374 252 380 262"/><path class="us-t" d="M262 300C300 270 330 330 366 302"/><path class="us-t" d="M362 292L384 302L360 314"/><path class="us-t" style="stroke-opacity:.55" d="M268 336C296 318 322 352 350 334"/><text class="us-hand2" x="296" y="238" text-anchor="middle">Morph</text><text class="us-hand" x="190" y="440" text-anchor="middle">trang 1</text><text class="us-hand" x="480" y="440" text-anchor="middle">trang 2</text></g><g transform="translate(176 22) rotate(-5)"><path class="us-tape" d="M-50 -13l6 6.5-6 6.5 6 6.5-6 6.5H44l6-6.5-6-6.5 6-6.5-6-6.5z"/></g><g transform="translate(552 18) rotate(6)"><path class="us-tape" d="M-50 -13l6 6.5-6 6.5 6 6.5-6 6.5H44l6-6.5-6-6.5 6-6.5-6-6.5z"/></g><g filter="url(#usA1)" class="reveal"><path class="us-lit" d="M625.1 462C624.3 466.7 624.1 471.2 618.9 475.3C613.7 479.4 603.6 486.2 593.8 486.8C584 487.5 571.7 481 560.3 479.2C548.8 477.5 531.8 479.3 525.2 476.4C518.6 473.6 519.3 466.4 520.7 462C522.1 457.6 527.5 453.3 533.8 450.1C540.2 446.9 549.7 444.1 558.8 443C568 441.9 578 442.7 588.8 443.4C599.6 444.2 617.6 444.2 623.7 447.3C629.7 450.4 625.9 457.3 625.1 462Z"/><path class="us-sky" d="M158.8 480C159.4 483.9 165.1 489.5 159.9 492.2C154.8 494.8 137.7 495.8 127.7 495.9C117.7 495.9 108.8 494.3 99.9 492.7C90.9 491 77.7 489.1 74 486.1C70.2 483 73.9 478 77.3 474.3C80.8 470.7 86.4 465.3 94.6 464C102.8 462.7 116.3 465.7 126.6 466.5C136.8 467.3 150.9 466.7 156.3 468.9C161.7 471.2 158.2 476.1 158.8 480Z"/></g><g transform="translate(448 520) rotate(-16)"><rect class="us-pen" x="0" y="-7" width="188" height="14" rx="6"/><rect class="us-cap" x="132" y="-7" width="26" height="14"/><path class="us-pen" d="M0 -7L-20 0L0 7Z"/></g></svg>
-    <p class="kicker reveal">SlideFly</p>
+    <p class="kicker reveal">Slide Morph</p>
     <h1 class="title reveal">Slide chuyển cảnh kiểu Morph trên trình duyệt</h1>
     <p class="subtitle reveal">Một file HTML, mở bằng Chrome là trình chiếu được</p>
     <p class="meta reveal">Bộ mẫu 9 kiểu slide</p>
@@ -97,7 +97,7 @@
 
   <!-- 6. two-col + takeaway -->
   <section class="slide" data-layout="two-col">
-    <h2 class="title reveal">PowerPoint Morph và SlideFly</h2>
+    <h2 class="title reveal">PowerPoint Morph và Slide Morph</h2>
     <div class="cols">
       <div class="col reveal-left">
         <h3>PowerPoint</h3>
@@ -108,7 +108,7 @@
         </ul>
       </div>
       <div class="col reveal-right">
-        <h3>SlideFly</h3>
+        <h3>Slide Morph</h3>
         <ul>
           <li>Chạy trên trình duyệt</li>
           <li>Sửa bằng nội dung chữ</li>
@@ -158,12 +158,12 @@
 
 </div>
 </div>
-<script src="../skill/slidefly/assets/morph-viz-diagrams.js"></script>
-<script src="../skill/slidefly/assets/morph-viz.js"></script>
-<script src="../skill/slidefly/assets/morph-engine.js"></script>
-<script src="../skill/slidefly/assets/morph-nav.js"></script>
-<script src="../skill/slidefly/assets/morph-audit.js"></script>
-<script src="../skill/slidefly/assets/morph-steps.js"></script>
-<script src="../skill/slidefly/assets/morph-icons.js"></script>
+<script src="../skill/slide-morph/assets/morph-viz-diagrams.js"></script>
+<script src="../skill/slide-morph/assets/morph-viz.js"></script>
+<script src="../skill/slide-morph/assets/morph-engine.js"></script>
+<script src="../skill/slide-morph/assets/morph-nav.js"></script>
+<script src="../skill/slide-morph/assets/morph-audit.js"></script>
+<script src="../skill/slide-morph/assets/morph-steps.js"></script>
+<script src="../skill/slide-morph/assets/morph-icons.js"></script>
 </body>
 </html>

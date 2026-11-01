@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mẫu SlideFly · Game show</title>
+<title>Mẫu Slide Morph · Game show</title>
 <!-- Đổi style: thay đúng 1 dòng link styles/*.css bên dưới. Minh họa SVG inline vẽ theo styles/game-show.art.md -->
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-base.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-layouts.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/styles/game-show.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-motion.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-viz.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-icons.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-base.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-layouts.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/styles/game-show.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-motion.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-viz.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-icons.css">
 <style>
 /* hand-drawn figures (game-show.art.md): flat candy fills, ink outline, hard offset shadow */
 .art { position: absolute; overflow: visible; pointer-events: none; }
@@ -30,7 +30,7 @@
   <!-- 1. cover + HÌNH 1: mascot slide đứng trên bục -->
   <section class="slide" data-layout="cover">
     <svg class="art" style="left:1120px; top:200px" width="700" height="730" viewBox="0 0 700 730" aria-hidden="true"><g class="reveal-scale"><g transform='translate(150 650) scale(0.74)' stroke-linejoin='round' stroke-linecap='round'><path d='M-52 -64Q-88 -78 -84 -126' fill='none' stroke='#1B1035' stroke-width='26'/><path d='M-52 -64Q-88 -78 -84 -126' fill='none' stroke='#4CC9F0' stroke-width='11'/><path d='M52 -64Q88 -78 84 -126' fill='none' stroke='#1B1035' stroke-width='26'/><path d='M52 -64Q88 -78 84 -126' fill='none' stroke='#4CC9F0' stroke-width='11'/><ellipse cx='-26' cy='-3' rx='20' ry='10' fill='#4CC9F0' stroke='#1B1035' stroke-width='7'/><ellipse cx='26' cy='-3' rx='20' ry='10' fill='#4CC9F0' stroke='#1B1035' stroke-width='7'/><path d='M-58 -10C-58 -94 -34 -132 0 -132C34 -132 58 -94 58 -10Q58 3 46 3H-46Q-58 3 -58 -10Z' fill='#4CC9F0' stroke='#1B1035' stroke-width='8'/><ellipse cx='0' cy='-34' rx='32' ry='28' fill='#FFF3D6'/><ellipse cx='-21' cy='-86' rx='10' ry='15' fill='#1B1035'/><circle cx='-24' cy='-91' r='4' fill='#fff'/><circle cx='-40' cy='-62' r='8' fill='#FF7EB6' fill-opacity='.65'/><ellipse cx='21' cy='-86' rx='10' ry='15' fill='#1B1035'/><circle cx='18' cy='-91' r='4' fill='#fff'/><circle cx='40' cy='-62' r='8' fill='#FF7EB6' fill-opacity='.65'/><path d='M-13 -64Q0 -34 13 -64Z' fill='#1B1035' stroke='#1B1035' stroke-width='4'/><path d='M-7 -49Q0 -42 7 -49Q0 -53 -7 -49Z' fill='#FF7EB6'/><path d='M-14 -130Q-18 -156 -2 -150Q0 -168 14 -150Q28 -148 18 -130Z' fill='#FFD23F' stroke='#1B1035' stroke-width='6'/></g></g><g class="reveal-scale" style="--i:2"><g transform='translate(550 710) scale(0.74)' stroke-linejoin='round' stroke-linecap='round'><path d='M-52 -64Q-88 -78 -84 -126' fill='none' stroke='#1B1035' stroke-width='26'/><path d='M-52 -64Q-88 -78 -84 -126' fill='none' stroke='#2EC27E' stroke-width='11'/><path d='M52 -64Q88 -78 84 -126' fill='none' stroke='#1B1035' stroke-width='26'/><path d='M52 -64Q88 -78 84 -126' fill='none' stroke='#2EC27E' stroke-width='11'/><ellipse cx='-26' cy='-3' rx='20' ry='10' fill='#2EC27E' stroke='#1B1035' stroke-width='7'/><ellipse cx='26' cy='-3' rx='20' ry='10' fill='#2EC27E' stroke='#1B1035' stroke-width='7'/><path d='M-58 -10C-58 -94 -34 -132 0 -132C34 -132 58 -94 58 -10Q58 3 46 3H-46Q-58 3 -58 -10Z' fill='#2EC27E' stroke='#1B1035' stroke-width='8'/><ellipse cx='0' cy='-34' rx='32' ry='28' fill='#FFF3D6'/><ellipse cx='-21' cy='-86' rx='10' ry='15' fill='#1B1035'/><circle cx='-24' cy='-91' r='4' fill='#fff'/><circle cx='-40' cy='-62' r='8' fill='#FF7EB6' fill-opacity='.65'/><ellipse cx='21' cy='-86' rx='10' ry='15' fill='#1B1035'/><circle cx='18' cy='-91' r='4' fill='#fff'/><circle cx='40' cy='-62' r='8' fill='#FF7EB6' fill-opacity='.65'/><path d='M-13 -64Q0 -34 13 -64Z' fill='#1B1035' stroke='#1B1035' stroke-width='4'/><path d='M-7 -49Q0 -42 7 -49Q0 -53 -7 -49Z' fill='#FF7EB6'/><path d='M0 -134V-150' stroke='#1B1035' stroke-width='6' fill='none'/><path d='M0 -150C-14 -168 -26 -150 -12 -140L0 -130L12 -140C26 -150 14 -168 0 -150Z' fill='#FF4F5E' stroke='#1B1035' stroke-width='5' transform='translate(0 -14)'/></g></g><g class="reveal-scale" style="--i:1"><g transform='translate(350 580) rotate(-4)' stroke-linejoin='round' stroke-linecap='round'><path d='M-52 -80V-22' stroke='#1B1035' stroke-width='26' fill='none'/><path d='M-52 -80V-22' stroke='#4CC9F0' stroke-width='11' fill='none'/><path d='M52 -80V-22' stroke='#1B1035' stroke-width='26' fill='none'/><path d='M52 -80V-22' stroke='#4CC9F0' stroke-width='11' fill='none'/><ellipse cx='-56' cy='-8' rx='28' ry='13' fill='#4CC9F0' stroke='#1B1035' stroke-width='7'/><ellipse cx='56' cy='-8' rx='28' ry='13' fill='#4CC9F0' stroke='#1B1035' stroke-width='7'/><path d='M-150 -176Q-206 -196 -198 -278' stroke='#1B1035' stroke-width='26' fill='none'/><path d='M-150 -176Q-206 -196 -198 -278' stroke='#FF7EB6' stroke-width='11' fill='none'/><path d='M150 -176Q206 -196 198 -278' stroke='#1B1035' stroke-width='26' fill='none'/><path d='M150 -176Q206 -196 198 -278' stroke='#FF7EB6' stroke-width='11' fill='none'/><circle cx='-198' cy='-286' r='16' fill='#FF7EB6' stroke='#1B1035' stroke-width='7'/><circle cx='198' cy='-286' r='16' fill='#FF7EB6' stroke='#1B1035' stroke-width='7'/><path d='M0 -252V-296' stroke='#1B1035' stroke-width='6' fill='none'/><circle cx='0' cy='-304' r='11' fill='#FFD23F' stroke='#1B1035' stroke-width='6'/><rect x='-150' y='-252' width='300' height='176' rx='22' fill='#FFF3D6' stroke='#1B1035' stroke-width='8'/><path d='M-146 -226V-232Q-146 -248 -130 -248H130Q146 -248 146 -232V-226Z' fill='#FF4F5E'/><circle cx='-120' cy='-236' r='5' fill='#FFF3D6'/><circle cx='-102' cy='-236' r='5' fill='#FFF3D6'/><circle cx='-84' cy='-236' r='5' fill='#FFF3D6'/><ellipse cx='-48' cy='-170' rx='12' ry='18' fill='#1B1035'/><circle cx='-52' cy='-176' r='4.5' fill='#fff'/><ellipse cx='48' cy='-170' rx='12' ry='18' fill='#1B1035'/><circle cx='44' cy='-176' r='4.5' fill='#fff'/><circle cx='-88' cy='-140' r='11' fill='#FF7EB6' fill-opacity='.7'/><circle cx='88' cy='-140' r='11' fill='#FF7EB6' fill-opacity='.7'/><path d='M-24 -150Q0 -102 24 -150Z' fill='#1B1035' stroke='#1B1035' stroke-width='5'/><path d='M-12 -122Q0 -112 12 -122Q0 -130 -12 -122Z' fill='#FF7EB6'/></g></g><g class="reveal-scale" style="--i:3"><g transform='translate(560 150) rotate(-10)' stroke-linejoin='round'><path d='M0.0 -104.0L21.0 -78.4L52.0 -90.1L57.4 -57.4L90.1 -52.0L78.4 -21.0L104.0 0.0L78.4 21.0L90.1 52.0L57.4 57.4L52.0 90.1L21.0 78.4L0.0 104.0L-21.0 78.4L-52.0 90.1L-57.4 57.4L-90.1 52.0L-78.4 21.0L-104.0 0.0L-78.4 -21.0L-90.1 -52.0L-57.4 -57.4L-52.0 -90.1L-21.0 -78.4Z' transform='translate(8 8)' fill='#1B1035'/><path d='M0.0 -104.0L21.0 -78.4L52.0 -90.1L57.4 -57.4L90.1 -52.0L78.4 -21.0L104.0 0.0L78.4 21.0L90.1 52.0L57.4 57.4L52.0 90.1L21.0 78.4L0.0 104.0L-21.0 78.4L-52.0 90.1L-57.4 57.4L-90.1 52.0L-78.4 21.0L-104.0 0.0L-78.4 -21.0L-90.1 -52.0L-57.4 -57.4L-52.0 -90.1L-21.0 -78.4Z' fill='#FFD23F' stroke='#1B1035' stroke-width='7'/><circle r='64' fill='none' stroke='#FF7EB6' stroke-width='6' stroke-dasharray='23 17'/></g><text class="gs-w" x="560" y="164" text-anchor="middle" transform="rotate(-10 560 150)">TUYỆT!</text></g><g class="reveal"><path d='M120.0 48.0L125.4 64.6L142.0 70.0L125.4 75.4L120.0 92.0L114.6 75.4L98.0 70.0L114.6 64.6Z' fill='#FFD23F' stroke='#1B1035' stroke-width='4' stroke-linejoin='round'/><path d='M600.0 312.0L604.5 325.5L618.0 330.0L604.5 334.5L600.0 348.0L595.5 334.5L582.0 330.0L595.5 325.5Z' fill='#FF7EB6' stroke='#1B1035' stroke-width='4' stroke-linejoin='round'/><path d='M70.0 314.0L74.0 326.0L86.0 330.0L74.0 334.0L70.0 346.0L66.0 334.0L54.0 330.0L66.0 326.0Z' fill='#4CC9F0' stroke='#1B1035' stroke-width='4' stroke-linejoin='round'/><path d='M636.0 8.0L639.5 18.5L650.0 22.0L639.5 25.5L636.0 36.0L632.5 25.5L622.0 22.0L632.5 18.5Z' fill='#2EC27E' stroke='#1B1035' stroke-width='4' stroke-linejoin='round'/></g></svg>
-    <p class="kicker reveal">SlideFly</p>
+    <p class="kicker reveal">Slide Morph</p>
     <h1 class="title reveal">Slide chuyển cảnh kiểu Morph trên trình duyệt</h1>
     <p class="subtitle reveal">Một file HTML, mở bằng Chrome là trình chiếu được</p>
     <p class="meta reveal">Bộ mẫu 9 kiểu slide</p>
@@ -85,7 +85,7 @@
 
   <!-- 6. two-col + takeaway -->
   <section class="slide" data-layout="two-col">
-    <h2 class="title reveal">PowerPoint Morph và SlideFly</h2>
+    <h2 class="title reveal">PowerPoint Morph và Slide Morph</h2>
     <div class="cols">
       <div class="col reveal-left">
         <h3>PowerPoint</h3>
@@ -96,7 +96,7 @@
         </ul>
       </div>
       <div class="col reveal-right">
-        <h3>SlideFly</h3>
+        <h3>Slide Morph</h3>
         <ul>
           <li>Chạy trên trình duyệt</li>
           <li>Sửa bằng nội dung chữ</li>
@@ -146,12 +146,12 @@
 
 </div>
 </div>
-<script src="../skill/slidefly/assets/morph-viz-diagrams.js"></script>
-<script src="../skill/slidefly/assets/morph-viz.js"></script>
-<script src="../skill/slidefly/assets/morph-engine.js"></script>
-<script src="../skill/slidefly/assets/morph-nav.js"></script>
-<script src="../skill/slidefly/assets/morph-audit.js"></script>
-<script src="../skill/slidefly/assets/morph-steps.js"></script>
-<script src="../skill/slidefly/assets/morph-icons.js"></script>
+<script src="../skill/slide-morph/assets/morph-viz-diagrams.js"></script>
+<script src="../skill/slide-morph/assets/morph-viz.js"></script>
+<script src="../skill/slide-morph/assets/morph-engine.js"></script>
+<script src="../skill/slide-morph/assets/morph-nav.js"></script>
+<script src="../skill/slide-morph/assets/morph-audit.js"></script>
+<script src="../skill/slide-morph/assets/morph-steps.js"></script>
+<script src="../skill/slide-morph/assets/morph-icons.js"></script>
 </body>
 </html>

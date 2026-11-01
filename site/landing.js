@@ -1,4 +1,4 @@
-/* SlideFly landing page: live deck projector, mini stage, OS tabs, copy buttons. */
+/* Slide Morph landing page: live deck projector, mini stage, OS tabs, copy buttons. */
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -90,7 +90,7 @@
   shelf.addEventListener('click', async (e) => {
     const btn = e.target.closest('.cp');
     if (!btn) return;
-    const text = `/slidefly Làm [số] slide về [chủ đề của bạn], style ${btn.dataset.cmd}`;
+    const text = `/slide-morph Làm [số] slide về [chủ đề của bạn], style ${btn.dataset.cmd}`;
     try { await navigator.clipboard.writeText(text); btn.textContent = 'Đã chép, dán vào Claude Code'; }
     catch { window.prompt('Chép dòng này:', text); }
     btn.classList.add('done');

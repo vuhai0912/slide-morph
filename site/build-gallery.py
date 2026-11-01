@@ -2,7 +2,7 @@
 
 Usage: python site/build-gallery.py
 
-Reads skill/slidefly/assets/styles/index.json and the demo decks gallery/NN_demo-<slug>.html, then writes
+Reads skill/slide-morph/assets/styles/index.json and the demo decks gallery/NN_demo-<slug>.html, then writes
 gallery/00-gallery.html (filter, search, copy-command buttons) and the #shelf block plus style counts in
 index.html. Run it again after adding or retiring a style.
 """
@@ -17,7 +17,7 @@ SHELF_FIRST = 12   # tiles shown before "Hiện cả N style"
 
 
 def styles():
-    idx = json.loads((ROOT / 'skill/slidefly/assets/styles/index.json').read_text(encoding='utf-8'))
+    idx = json.loads((ROOT / 'skill/slide-morph/assets/styles/index.json').read_text(encoding='utf-8'))
     decks = {m.group(2): (int(m.group(1)), p.name) for p in GAL.glob('*_demo-*.html')
              if (m := re.match(r'(\d+)_demo-(.+)\.html$', p.name))}
     out = [dict(s, num=decks[s['slug']][0], deck=decks[s['slug']][1]) for s in idx if s['slug'] in decks]
@@ -37,7 +37,7 @@ def card(s):
 
 
 PAGE = '''<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Thư viện style SlideFly</title><style>
+<title>Thư viện style Slide Morph</title><style>
 :root{--bg:#f4f2ee;--fg:#1b1b1b;--muted:#666;--card:#fff;--line:#ddd}
 @media (prefers-color-scheme:dark){:root{--bg:#141414;--fg:#eee;--muted:#999;--card:#1f1f1f;--line:#333}}
 body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif}
@@ -55,7 +55,7 @@ code{font-size:12px;color:var(--muted)}.tag{display:inline-block;font-size:12px;
 .empty{grid-column:1/-1;color:var(--muted)}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--fg);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;transition:.25s;pointer-events:none;max-width:calc(100% - 32px)}
 .toast.show{opacity:1;transform:translate(-50%,0)}
-</style></head><body><header><h1>Thư viện style SlideFly</h1>
+</style></head><body><header><h1>Thư viện style Slide Morph</h1>
 <p>__TOTAL__ style (__ART__ style hai lớp có minh họa riêng từng slide). Rê chuột để xem slide nội dung, bấm ảnh để mở deck demo (mũi tên để chuyển slide). Bấm <b>Chép lệnh</b> rồi dán vào Claude Code, thay phần trong ngoặc vuông bằng chủ đề của bạn.</p>
 <div class="bar"><button class="on" data-f="all">Tất cả</button><button data-f="art">Hai lớp, có minh họa</button><button data-f="dark">Nền tối</button><button data-f="light">Nền sáng</button><button data-f="mixed">Pha trộn</button>
 <input id="q" placeholder="Tìm: công nghệ, sang trọng, Tết, giấy..."><span id="count"></span></div></header><main>
@@ -70,7 +70,7 @@ document.querySelectorAll('.bar button').forEach(b=>b.onclick=()=>{document.quer
 const toast=document.getElementById('toast');function show(m){toast.textContent=m;toast.classList.add('show');clearTimeout(show.t);show.t=setTimeout(()=>toast.classList.remove('show'),2400)}
 async function copy(text,msg){try{await navigator.clipboard.writeText(text);show(msg)}catch(e){window.prompt('Chép dòng này:',text)}}
 document.querySelector('main').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
-if(b.dataset.cmd)copy(`/slidefly Làm [số] slide về [chủ đề của bạn], style ${b.dataset.cmd}`,'Đã chép lệnh, dán vào Claude Code và thay phần trong ngoặc vuông');
+if(b.dataset.cmd)copy(`/slide-morph Làm [số] slide về [chủ đề của bạn], style ${b.dataset.cmd}`,'Đã chép lệnh, dán vào Claude Code và thay phần trong ngoặc vuông');
 if(b.dataset.name)copy(b.dataset.name,'Đã chép tên style '+b.dataset.name)});</script>
 </body></html>
 '''

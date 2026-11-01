@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mẫu SlideFly · Tranh khắc gỗ</title>
+<title>Mẫu Slide Morph · Tranh khắc gỗ</title>
 <!-- Đổi style: thay đúng 1 dòng link styles/*.css bên dưới. Minh họa SVG vẽ theo styles/woodcut.art.md -->
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-base.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-layouts.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/styles/woodcut.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-motion.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-viz.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-icons.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-base.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-layouts.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/styles/woodcut.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-motion.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-viz.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-icons.css">
 <style>
 /* carved figures (woodcut.art.md): black wood, paper = what the knife removed, one orange plate */
 .art { position: absolute; overflow: visible; pointer-events: none; }
@@ -42,7 +42,7 @@
   <!-- 1. cover + HÌNH 1: máy bay giấy khắc gỗ bay ngang vầng mặt trời -->
   <section class="slide" data-layout="cover">
     <svg class="art" style="left:1100px; top:90px" width="760" height="940" viewBox="0 0 760 940" aria-hidden="true"><path class="wc-p" d="M38 560L66.1 552.5L93.1 542.5L119.9 532L146.5 521L172.9 509.5L199.1 497.5L225.1 485L250 470L250 470L221.9 477.5L194.9 487.5L168.1 498L141.5 509L115.1 520.5L88.9 532.5L62.9 545L38 560ZM96 640L122.8 631.3L148.7 620.8L174.5 609.9L200.1 598.6L225.5 586.9L250.7 574.8L275.8 562.3L300 548L300 548L273.2 556.7L247.3 567.2L221.5 578.1L195.9 589.4L170.5 601.1L145.3 613.2L120.2 625.7L96 640ZM60 470L77.4 464.1L94 456.8L110.5 449.1L126.8 441.1L143 432.8L159 424.3L174.9 415.3L190 405L190 405L172.6 410.9L156 418.2L139.5 425.9L123.2 433.9L107 442.2L91 450.7L75.1 459.7L60 470Z"/><path class="wc-p" d="M40 684.5l4.4 5.5l-4.4 5.5l-4.4 -5.5ZM48 668.5l4.2 5.2l-4.2 5.2l-4.2 -5.2ZM56 652.8l4 5l-4 5l-4 -5ZM64 637.6l3.8 4.7l-3.8 4.7l-3.8 -4.7ZM72 623.2l3.6 4.5l-3.6 4.5l-3.6 -4.5ZM80 609.8l3.4 4.2l-3.4 4.2l-3.4 -4.2ZM88 597.5l3.2 4l-3.2 4l-3.2 -4ZM96 586.4l3 3.7l-3 3.7l-3 -3.7ZM104 576.7l2.8 3.5l-2.8 3.5l-2.8 -3.5ZM112 568.2l2.6 3.2l-2.6 3.2l-2.6 -3.2ZM120 561.1l2.4 3l-2.4 3l-2.4 -3ZM128 555l2.2 2.7l-2.2 2.7l-2.2 -2.7ZM136 549.9l2 2.5l-2 2.5l-2 -2.5ZM144 545.6l1.8 2.2l-1.8 2.2l-1.8 -2.2ZM152 541.8l1.6 2l-1.6 2l-1.6 -2ZM160 538.3l1.4 1.7l-1.4 1.7l-1.4 -1.7Z"/><g transform="translate(362 326) rotate(-16)"><path class="wc-halo" d="M230 0L-190 -150L-135 -14L-165 0L-135 14L-190 150Z"/><path class="wc-i" d="M230 0L-190 -150L-135 -14L-165 0L-135 14L-190 150Z"/><path class="wc-p" d="M120.8 -23L84.7 -38L48.3 -52L11.7 -65.7L-25 -79L-61.8 -92L-99 -104L-99 -104L-62.9 -89L-26.5 -75L10.1 -61.4L46.8 -48L83.6 -35L120.8 -23ZM120.8 -13.6L85.8 -28.4L50.5 -42.3L15.1 -56L-20.4 -69.3L-56 -82.4L-92 -94.6L-92 -94.6L-57 -79.8L-21.7 -65.9L13.7 -52.3L49.2 -38.9L84.8 -25.8L120.8 -13.6ZM120.8 -4.2L86.9 -18.8L52.8 -32.7L18.5 -46.3L-15.8 -59.7L-50.3 -72.8L-85 -85.2L-85 -85.2L-51.1 -70.6L-17 -56.8L17.3 -43.1L51.6 -29.8L86.1 -16.6L120.8 -4.2ZM120.8 5.2L88 -9.2L55 -23L21.9 -36.6L-11.2 -50L-44.5 -63.2L-78 -75.8L-78 -75.8L-45.2 -61.4L-12.2 -47.6L20.9 -34L54 -20.6L87.3 -7.4L120.8 5.2ZM120.8 14.6L89.1 0.4L57.3 -13.4L25.3 -26.9L-6.7 -40.4L-38.7 -53.6L-71 -66.4L-71 -66.4L-39.3 -52.2L-7.5 -38.5L24.5 -24.9L56.5 -11.5L88.5 1.8L120.8 14.6ZM190 14L139.1 14.8L88.3 16.4L37.4 18.3L-13.4 20.4L-64.2 22.8L-115 26L-115 26L-64.1 25.2L-13.3 23.6L37.6 21.7L88.4 19.6L139.2 17.2L190 14ZM70 62L38 70.3L6.3 79.3L-25.4 88.6L-57.1 98L-88.6 107.6L-120 118L-120 118L-88 109.7L-56.3 100.7L-24.6 91.4L7.1 82L38.6 72.4L70 62Z"/><path class="wc-pk" d="M230 0L-135 -14M230 0L-135 14"/></g></svg>
-    <p class="kicker reveal">SlideFly</p>
+    <p class="kicker reveal">Slide Morph</p>
     <h1 class="title reveal">Slide chuyển cảnh kiểu Morph trên trình duyệt</h1>
     <p class="subtitle reveal">Một file HTML, mở bằng Chrome là trình chiếu được</p>
     <p class="meta reveal">Bộ mẫu 9 kiểu slide</p>
@@ -97,7 +97,7 @@
 
   <!-- 6. two-col + takeaway -->
   <section class="slide" data-layout="two-col">
-    <h2 class="title reveal">PowerPoint Morph và SlideFly</h2>
+    <h2 class="title reveal">PowerPoint Morph và Slide Morph</h2>
     <div class="cols">
       <div class="col reveal-left">
         <h3>PowerPoint</h3>
@@ -108,7 +108,7 @@
         </ul>
       </div>
       <div class="col reveal-right">
-        <h3>SlideFly</h3>
+        <h3>Slide Morph</h3>
         <ul>
           <li>Chạy trên trình duyệt</li>
           <li>Sửa bằng nội dung chữ</li>
@@ -158,12 +158,12 @@
 
 </div>
 </div>
-<script src="../skill/slidefly/assets/morph-viz-diagrams.js"></script>
-<script src="../skill/slidefly/assets/morph-viz.js"></script>
-<script src="../skill/slidefly/assets/morph-engine.js"></script>
-<script src="../skill/slidefly/assets/morph-nav.js"></script>
-<script src="../skill/slidefly/assets/morph-audit.js"></script>
-<script src="../skill/slidefly/assets/morph-steps.js"></script>
-<script src="../skill/slidefly/assets/morph-icons.js"></script>
+<script src="../skill/slide-morph/assets/morph-viz-diagrams.js"></script>
+<script src="../skill/slide-morph/assets/morph-viz.js"></script>
+<script src="../skill/slide-morph/assets/morph-engine.js"></script>
+<script src="../skill/slide-morph/assets/morph-nav.js"></script>
+<script src="../skill/slide-morph/assets/morph-audit.js"></script>
+<script src="../skill/slide-morph/assets/morph-steps.js"></script>
+<script src="../skill/slide-morph/assets/morph-icons.js"></script>
 </body>
 </html>

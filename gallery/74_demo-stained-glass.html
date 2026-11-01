@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mẫu SlideFly · Kính màu</title>
+<title>Mẫu Slide Morph · Kính màu</title>
 <!-- Đổi style: thay đúng 1 dòng link styles/*.css bên dưới. Minh họa SVG vẽ theo styles/stained-glass.art.md -->
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-base.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-layouts.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/styles/stained-glass.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-motion.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-viz.css">
-<link rel="stylesheet" href="../skill/slidefly/assets/morph-icons.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-base.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-layouts.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/styles/stained-glass.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-motion.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-viz.css">
+<link rel="stylesheet" href="../skill/slide-morph/assets/morph-icons.css">
 <style>
 /* leaded glass figures (stained-glass.art.md): coloured pieces, thick lead, brown grisaille */
 .art { position: absolute; overflow: visible; pointer-events: none; }
@@ -39,7 +39,7 @@
   <!-- 1. cover + hình minh họa -->
   <section class="slide" data-layout="cover">
     <svg class="art" style="left:1320px; top:500px" width="280" height="280" viewBox="0 0 280 280" aria-hidden="true"><defs><clipPath id="sgc1"><circle cx="140" cy="140" r="86"/></clipPath></defs><circle cx="140" cy="140" r="126" fill="#0F0B09"/><circle class="sg-rb" cx="140" cy="140" r="118"/><circle class="sg-gd sg-x" cx="245.0" cy="140.0" r="7"/><circle class="sg-gd sg-x" cx="237.0" cy="180.2" r="7"/><circle class="sg-gd sg-x" cx="214.2" cy="214.2" r="7"/><circle class="sg-gd sg-x" cx="180.2" cy="237.0" r="7"/><circle class="sg-gd sg-x" cx="140.0" cy="245.0" r="7"/><circle class="sg-gd sg-x" cx="99.8" cy="237.0" r="7"/><circle class="sg-gd sg-x" cx="65.8" cy="214.2" r="7"/><circle class="sg-gd sg-x" cx="43.0" cy="180.2" r="7"/><circle class="sg-gd sg-x" cx="35.0" cy="140.0" r="7"/><circle class="sg-gd sg-x" cx="43.0" cy="99.8" r="7"/><circle class="sg-gd sg-x" cx="65.8" cy="65.8" r="7"/><circle class="sg-gd sg-x" cx="99.8" cy="43.0" r="7"/><circle class="sg-gd sg-x" cx="140.0" cy="35.0" r="7"/><circle class="sg-gd sg-x" cx="180.2" cy="43.0" r="7"/><circle class="sg-gd sg-x" cx="214.2" cy="65.8" r="7"/><circle class="sg-gd sg-x" cx="237.0" cy="99.8" r="7"/><circle class="sg-wh sg-x" cx="140" cy="140" r="90"/><g clip-path="url(#sgc1)"><rect class="sg-cb2" x="40" y="40" width="200" height="200"/><path class="sg-gd2" d="M40 128C90 108 150 140 240 112V176C170 196 100 160 40 184Z"/><path class="sg-gr" d="M40 176C100 156 170 192 240 170V240H40Z"/><circle class="sg-gd sg-t" cx="196" cy="86" r="17"/><path class="sg-wh sg-t" d="M54 72q10 -14 26 -6q8 -12 22 -2q14 -2 14 10q-4 8 -20 6H66q-14 0 -12 -8z"/><path class="sg-wh sg-t" d="M70 206L150 142L224 112L112 206Z" fill-opacity="0"/><path class="sg-wh" d="M222 92L72 134L122 156Z"/><path class="sg-cb sg-t" d="M222 92L122 156L104 210Z"/><path class="sg-rb sg-t" d="M72 134L122 156L88 166Z"/><path class="sg-gris" d="M132 168L186 130M126 182L172 148M120 196L150 172M152 120L196 104"/><path class="sg-hi" d="M218 96L90 132"/></g><circle cx="140" cy="140" r="90" fill="none" stroke="#0F0B09" stroke-width="6"/></svg>
-    <p class="kicker reveal">SlideFly</p>
+    <p class="kicker reveal">Slide Morph</p>
     <h1 class="title reveal">Slide chuyển cảnh kiểu Morph trên trình duyệt</h1>
     <p class="subtitle reveal">Một file HTML, mở bằng Chrome là trình chiếu được</p>
     <p class="meta reveal">Bộ mẫu 9 kiểu slide</p>
@@ -94,7 +94,7 @@
 
   <!-- 6. two-col + takeaway -->
   <section class="slide" data-layout="two-col">
-    <h2 class="title reveal">PowerPoint Morph và SlideFly</h2>
+    <h2 class="title reveal">PowerPoint Morph và Slide Morph</h2>
     <div class="cols">
       <div class="col reveal-left">
         <h3>PowerPoint</h3>
@@ -105,7 +105,7 @@
         </ul>
       </div>
       <div class="col reveal-right">
-        <h3>SlideFly</h3>
+        <h3>Slide Morph</h3>
         <ul>
           <li>Chạy trên trình duyệt</li>
           <li>Sửa bằng nội dung chữ</li>
@@ -155,12 +155,12 @@
 
 </div>
 </div>
-<script src="../skill/slidefly/assets/morph-viz-diagrams.js"></script>
-<script src="../skill/slidefly/assets/morph-viz.js"></script>
-<script src="../skill/slidefly/assets/morph-engine.js"></script>
-<script src="../skill/slidefly/assets/morph-nav.js"></script>
-<script src="../skill/slidefly/assets/morph-audit.js"></script>
-<script src="../skill/slidefly/assets/morph-steps.js"></script>
-<script src="../skill/slidefly/assets/morph-icons.js"></script>
+<script src="../skill/slide-morph/assets/morph-viz-diagrams.js"></script>
+<script src="../skill/slide-morph/assets/morph-viz.js"></script>
+<script src="../skill/slide-morph/assets/morph-engine.js"></script>
+<script src="../skill/slide-morph/assets/morph-nav.js"></script>
+<script src="../skill/slide-morph/assets/morph-audit.js"></script>
+<script src="../skill/slide-morph/assets/morph-steps.js"></script>
+<script src="../skill/slide-morph/assets/morph-icons.js"></script>
 </body>
 </html>
