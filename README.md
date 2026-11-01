@@ -4,7 +4,7 @@ Skill cho [Claude Code](https://claude.com/claude-code), [Codex](https://learn.c
 
 *An agent skill for Claude Code, Codex and Antigravity that builds single-file HTML decks with PowerPoint-Morph-like transitions: 85 styles, auto-filling layouts and an automatic fill/overflow audit. Docs are in Vietnamese.*
 
-**Xem trực tuyến:** [Thư viện 85 style](https://vuhai2002.github.io/slidemorph/gallery/00-gallery.html) · [Deck mẫu 20 slide (Stencil & Tablet)](https://vuhai2002.github.io/slidemorph/examples/ai-agent-stencil-tablet-20-slide.html) · [Deck mẫu 15 slide (Swiss Modern)](https://vuhai2002.github.io/slidemorph/examples/ai-agent-swiss-15-slide.html)
+**Xem trực tuyến:** [Thư viện 85 style](https://vuhai2002.github.io/slide-morph/gallery/00-gallery.html) · [Deck mẫu 20 slide (Stencil & Tablet)](https://vuhai2002.github.io/slide-morph/examples/ai-agent-stencil-tablet-20-slide.html) · [Deck mẫu 15 slide (Swiss Modern)](https://vuhai2002.github.io/slide-morph/examples/ai-agent-swiss-15-slide.html)
 
 ![Thư viện style](docs/gallery.jpg)
 
@@ -49,20 +49,20 @@ Skill viết theo chuẩn chung `SKILL.md`, nên cùng một thư mục `skill/s
 macOS, Linux, Git Bash:
 
 ```bash
-git clone https://github.com/vuhai2002/slidemorph.git
+git clone https://github.com/vuhai2002/slide-morph.git
 mkdir -p ~/.claude/skills ~/.agents/skills ~/.gemini/config/skills
-cp -r slidemorph/skill/slidefly ~/.claude/skills/
-cp -r slidemorph/skill/slidefly ~/.agents/skills/
-cp -r slidemorph/skill/slidefly ~/.gemini/config/skills/
+cp -r slide-morph/skill/slidefly ~/.claude/skills/
+cp -r slide-morph/skill/slidefly ~/.agents/skills/
+cp -r slide-morph/skill/slidefly ~/.gemini/config/skills/
 ```
 
 Windows PowerShell:
 
 ```powershell
-git clone https://github.com/vuhai2002/slidemorph.git
+git clone https://github.com/vuhai2002/slide-morph.git
 foreach ($d in "$HOME\.claude\skills", "$HOME\.agents\skills", "$HOME\.gemini\config\skills") {
   New-Item -ItemType Directory -Force $d | Out-Null
-  Copy-Item -Recurse slidemorph\skill\slidefly $d
+  Copy-Item -Recurse slide-morph\skill\slidefly $d
 }
 ```
 
