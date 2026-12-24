@@ -4,7 +4,7 @@ Skill cho [Claude Code](https://claude.com/claude-code), [Codex](https://learn.c
 
 *An agent skill for Claude Code, Codex and Antigravity that builds single-file HTML decks with PowerPoint-Morph-like transitions: 85 styles, auto-filling layouts and an automatic fill/overflow audit. Docs are in Vietnamese.*
 
-**Xem trực tuyến:** [Thư viện 85 style](https://vuhai2002.github.io/slide-morph/gallery/00-gallery.html) · [Deck mẫu 20 slide (Stencil & Tablet)](https://vuhai2002.github.io/slide-morph/examples/ai-agent-stencil-tablet-20-slide.html) · [Deck mẫu 15 slide (Swiss Modern)](https://vuhai2002.github.io/slide-morph/examples/ai-agent-swiss-15-slide.html)
+**Xem trực tuyến:** [Thư viện 85 style](https://vuhai0912.github.io/slide-morph/gallery/00-gallery.html) · [Deck mẫu 20 slide (Stencil & Tablet)](https://vuhai0912.github.io/slide-morph/examples/ai-agent-stencil-tablet-20-slide.html) · [Deck mẫu 15 slide (Swiss Modern)](https://vuhai0912.github.io/slide-morph/examples/ai-agent-swiss-15-slide.html)
 
 ![Thư viện style](docs/gallery.jpg)
 
